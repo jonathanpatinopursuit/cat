@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>🐱 Cat Gallery</h1>
+    <p class="subtitle">A little gallery of cats, fetched fresh every time.</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <button id="refresh-btn">Get New Cats</button>
+      <label class="count-label">
+        How many?
+        <input type="number" id="count-input" min="1" max="20" value="9" />
+      </label>
+    </div>
+
+    <section id="gallery" class="gallery" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Images courtesy of <a href="https://cataas.com" target="_blank" rel="noopener">cataas.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
