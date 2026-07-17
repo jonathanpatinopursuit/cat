@@ -34,7 +34,7 @@ function toggleFavorite(url) {
 
 function catImageUrl() {
   // A random query string keeps the browser from caching every "random" cat as the same image.
-  return `https://cataas.com/cat?json=false&_=${Date.now()}-${Math.random()}`;
+  return `https://cataas.com/cat?_=${Date.now()}-${Math.random()}`;
 }
 
 function createCatCard() {
